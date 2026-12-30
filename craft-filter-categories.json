@@ -1,0 +1,76 @@
+{
+  "categoriesFilters": [
+    {
+      "categoryFilterId": 1,
+      "categoryFilterName": "Редкость",
+      "filters": [
+        {
+          "filterId": 1,
+          "filterName": "Обычные",
+          "color": "#FDFDFD",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 2,
+          "filterName": "Необычные",
+          "color": "#12DD00",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 3,
+          "filterName": "Редкие",
+          "color": "#3EA2FF",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 4,
+          "filterName": "Эпические",
+          "color": "#C173FE",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 5,
+          "filterName": "Легендарные",
+          "color": "#FFCC00",
+          "iconCDN": ""
+        }
+      ]
+    },
+    {
+      "categoryFilterId": 2,
+      "categoryFilterName": "Ресурсы",
+      "filters": [
+        {
+          "filterId": 6,
+          "filterName": "Есть ресурсы",
+          "color": "#FDFDFD",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 7,
+          "filterName": "Нет ресурсов",
+          "color": "#FDFDFD",
+          "iconCDN": ""
+        }
+      ]
+    },
+    {
+      "categoryFilterId": 3,
+      "categoryFilterName": "Доступность",
+      "filters": [
+        {
+          "filterId": 8,
+          "filterName": "Открыто",
+          "color": "#FDFDFD",
+          "iconCDN": ""
+        },
+        {
+          "filterId": 9,
+          "filterName": "Закрыто",
+          "color": "#FDFDFD",
+          "iconCDN": ""
+        }
+      ]
+    }
+  ]
+}
